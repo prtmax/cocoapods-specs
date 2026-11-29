@@ -1,0 +1,29 @@
+{
+  "name": "OpenCV",
+  "version": "4.13.0",
+  "summary": "OpenCV computer vision library for iOS.",
+  "description": "Prebuilt OpenCV XCFramework for iOS devices and simulators.",
+  "homepage": "https://github.com/opencv/opencv",
+  "license": {
+    "type": "Apache-2.0",
+    "text": "OpenCV is licensed under the Apache License, Version 2.0. See https://github.com/opencv/opencv/blob/4.13.0/LICENSE."
+  },
+  "authors": "OpenCV contributors",
+  "source": {
+    "http": "https://github.com/prtmax/cocoapods-specs/releases/download/opencv-4.13.0/opencv2.xcframework.zip",
+    "sha256": "41fc3bf0f2af1660e24694a3e05d5c56e5869a133cea7084a7e262d54dd5b675"
+  },
+  "platforms": {
+    "ios": "15.1"
+  },
+  "vendored_frameworks": "build/opencv2.xcframework",
+  "static_framework": true,
+  "frameworks": [
+    "AVFoundation",
+    "CoreImage",
+    "CoreMedia",
+    "CoreVideo",
+    "Accelerate"
+  ],
+  "libraries": "c++"
+}
