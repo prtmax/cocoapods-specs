@@ -19,5 +19,6 @@ CocoaPods resolves mirrored pod versions from this repository first (with SHA-25
 | --- | --- | --- |
 | `onnxruntime-c` | `1.19.0`, `1.23.0` | `onnxruntime-1.19.0`, `onnxruntime-1.23.0` |
 | `onnxruntime-objc` | `1.19.0`, `1.23.0` | `onnxruntime-1.19.0`, `onnxruntime-1.23.0` |
+| `OpenCV` | `4.13.0` | `opencv-4.13.0` |
 
-Licenses for each mirrored package are preserved inside their respective release archives.
+The ONNX Runtime archives include their licenses. The OpenCV release provides the Apache-2.0 license alongside the unchanged upstream archive.
